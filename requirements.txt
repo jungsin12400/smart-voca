@@ -1,0 +1,12 @@
+# 2025-10-27 - Smart Vocab - 프로젝트 의존성
+# 파일 위치: requirements.txt
+
+# GUI 프레임워크
+PyQt5==5.15.9
+
+# 데이터 처리
+pandas==2.0.3
+openpyxl==3.1.2
+
+# 기타
+python-dateutil==2.8.2

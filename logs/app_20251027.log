@@ -1,0 +1,85 @@
+2025-10-27 11:19:19,877 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 11:19:19,877 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 11:19:19,877 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 11:19:19,877 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 11:19:19,889 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 11:19:19,889 [INFO] controllers.word_controller:135 - 목록 갱신: 3건
+2025-10-27 11:19:19,908 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 11:19:20,123 [INFO] __main__:72 - 애플리케이션 시작
+2025-10-27 12:15:53,267 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 12:15:53,267 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 12:15:53,267 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 12:15:53,267 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 12:15:53,267 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 12:15:53,267 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:15:53,290 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 12:15:53,409 [INFO] __main__:72 - 애플리케이션 시작
+2025-10-27 12:16:13,314 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:16:18,565 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:16:19,441 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:16:19,784 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:16:20,003 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:16:22,003 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:16:31,706 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:16:40,437 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:43:50,626 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 12:43:50,626 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 12:43:50,626 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 12:43:50,626 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 12:43:50,631 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 12:43:50,631 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:43:50,640 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 12:48:39,962 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 12:48:39,962 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 12:48:39,962 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 12:48:39,962 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 12:48:39,975 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 12:48:39,976 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:48:39,985 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 12:48:39,985 [INFO] views.learning_view:40 - LearningView 초기화 완료
+2025-10-27 12:48:40,081 [INFO] __main__:78 - 애플리케이션 시작
+2025-10-27 12:49:16,049 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 12:49:16,049 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 12:49:16,049 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 12:49:16,049 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 12:49:16,059 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 12:49:16,059 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:49:16,068 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 12:49:16,069 [INFO] views.learning_view:40 - LearningView 초기화 완료
+2025-10-27 12:49:16,166 [INFO] __main__:78 - 애플리케이션 시작
+2025-10-27 12:56:24,743 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 12:56:24,743 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 12:56:24,743 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 12:56:24,743 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 12:56:24,748 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 12:56:24,748 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 12:56:24,756 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 12:56:24,758 [INFO] views.learning_view:40 - LearningView 초기화 완료
+2025-10-27 12:56:24,875 [INFO] __main__:78 - 애플리케이션 시작
+2025-10-27 13:00:35,893 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 13:00:35,893 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 13:00:35,893 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 13:00:35,893 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 13:00:35,909 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 13:00:35,909 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 13:00:35,919 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 13:00:35,919 [INFO] views.learning_view:40 - LearningView 초기화 완료
+2025-10-27 13:00:36,035 [INFO] __main__:78 - 애플리케이션 시작
+2025-10-27 13:06:02,596 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 13:06:02,596 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 13:06:02,596 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 13:06:02,596 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 13:06:02,596 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 13:06:02,596 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 13:06:02,618 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 13:06:02,618 [INFO] views.learning_view:40 - LearningView 초기화 완료
+2025-10-27 13:06:02,734 [INFO] __main__:78 - 애플리케이션 시작
+2025-10-27 13:18:43,656 [INFO] views.main_window:63 - 5개 탭 생성 완료
+2025-10-27 13:18:43,656 [INFO] views.main_window:95 - 상태바 생성 완료
+2025-10-27 13:18:43,656 [INFO] views.main_window:39 - UI 초기화 완료
+2025-10-27 13:18:43,656 [INFO] views.main_window:21 - 메인 윈도우 초기화 완료
+2025-10-27 13:18:43,656 [INFO] views.word_management_view:25 - WordManagementView 초기화 완료
+2025-10-27 13:18:43,656 [INFO] controllers.word_controller:135 - 목록 갱신: 0건
+2025-10-27 13:18:43,679 [INFO] views.main_window:112 - 단어 관리 View 설정 완료
+2025-10-27 13:18:43,679 [INFO] views.learning_view:40 - LearningView 초기화 완료
+2025-10-27 13:18:43,809 [INFO] __main__:78 - 애플리케이션 시작
